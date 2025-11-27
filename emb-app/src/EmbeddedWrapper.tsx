@@ -20,7 +20,14 @@ export class EmbeddedWrapper extends HTMLElement {
         });
 
         this.container = document.createElement("div");
-        this.container.classList.add("flex", "h-full", "w-full", "flex-1", "justify-center");
+        this.container.classList.add(
+            "survey-wrapper",
+            "flex",
+            "h-full",
+            "w-full",
+            "flex-1",
+            "justify-center",
+        );
         this.styleTag = document.createElement("style");
         this.styleTag.textContent = `${tailwindStyles}`;
 
