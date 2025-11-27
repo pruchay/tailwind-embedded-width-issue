@@ -7,8 +7,8 @@ function App() {
       <p className='mb-10'>Here will be an embedded app</p>
       <div className='w-[1200px]'>
         <embedded-app
-            width="1200px"
-            height="900px"
+            width="400px"
+            height="600px"
             className="flex h-full flex-1"
         >
         </embedded-app>

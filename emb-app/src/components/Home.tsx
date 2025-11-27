@@ -13,7 +13,7 @@ export const Home = ({
 }) => {
     console.log('isEmbeddedMode', isEmbeddedMode)
 
-    return <div className="relative" style={{ height, width }}>
+    return <div className="@container relative" style={{ height, width,  containerType: "inline-size", }}>
         <div
             className={
                 classNames("bg-blue-400 flex flex-col items-center bg-cover bg-center bg-no-repeat", {

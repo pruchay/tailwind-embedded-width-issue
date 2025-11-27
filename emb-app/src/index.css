@@ -38,3 +38,7 @@
         color: gray;
     }
 }
+
+.survey-wrapper {
+    container-type: inline-size;
+}
